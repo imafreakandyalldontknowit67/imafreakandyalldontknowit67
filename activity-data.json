@@ -1,12 +1,6 @@
 {
-  "updated": "2026-12-14 04:36 UTC",
+  "updated": "2026-12-15 04:34 UTC",
   "entries": [
-    {
-      "date": "2026-11-13T23:34:55Z",
-      "repo": "steal-a-template",
-      "label": "Pushed updates",
-      "url": "https://github.com/imafreakandyalldontknowit67/steal-a-template"
-    },
     {
       "date": "2026-11-13T23:27:23Z",
       "repo": "steal-a-template",
@@ -18,6 +12,12 @@
       "repo": "steal-a-template",
       "label": "Pushed updates",
       "url": "https://github.com/imafreakandyalldontknowit67/steal-a-template"
+    },
+    {
+      "date": "2026-11-06T20:45:57Z",
+      "repo": "TaskbarX-Rust",
+      "label": "Released v0.1.4",
+      "url": "https://github.com/imafreakandyalldontknowit67/TaskbarX-Rust/releases/tag/v0.1.4"
     }
   ]
 }

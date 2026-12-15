@@ -11,7 +11,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-  <img src="assets/stats-dark.svg" width="900" alt="Public GitHub snapshot: 6 repositories, 15 stars including forks, 2 followers. Languages by code bytes, excluding forks: Luau 64.1%, Rust 26.5%, PowerShell 5.9%, Python 2.9%. Updated 2026-12-14 04:36 UTC.">
+  <img src="assets/stats-dark.svg" width="900" alt="Public GitHub snapshot: 6 repositories, 15 stars including forks, 2 followers. Languages by code bytes, excluding forks: Luau 64.1%, Rust 26.5%, PowerShell 5.9%, Python 2.9%. Updated 2026-12-15 04:34 UTC.">
 </picture>
 <!-- stats:end -->
 
@@ -45,11 +45,11 @@
 </picture>
 </a>
 
-<a href="https://github.com/imafreakandyalldontknowit67/steal-a-template">
+<a href="https://github.com/imafreakandyalldontknowit67/TaskbarX-Rust/releases/tag/v0.1.4">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-2-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/activity-2-light.svg">
-  <img src="assets/activity-2-dark.svg" width="900" alt="2026-11-13: steal-a-template — Pushed updates">
+  <img src="assets/activity-2-dark.svg" width="900" alt="2026-11-06: TaskbarX-Rust — Released v0.1.4">
 </picture>
 </a>
 
